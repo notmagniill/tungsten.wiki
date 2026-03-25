@@ -1,13 +1,11 @@
 Tungsten can be installed in various different ways.
 
-## Rokit
+## Rokit, Aftman or Foreman
+You can install Tungsten with these three package managers (they work similarly) by running:
 ```
-rokit add notmagniill/tungsten
+rokit | aftman | foreman add notmagniill/tungsten
 ```
-> [!WARNING]
-> The current build of Tungsten is broken and is unable to install with Rokit.
-> Future versions will fix that issue, so this method of installation is displayed.
-
+Remember to change the command to whatever you are installing Tungsten with.
 ## Cargo
 Installing with Cargo requires Rust to be installed. If you don't have it, grab it from
 [rust-lang.org](https://www.rust-lang.org/learn/get-started).
