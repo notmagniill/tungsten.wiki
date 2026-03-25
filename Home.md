@@ -2,7 +2,7 @@
 Another command line tool to handle Roblox assets similar to Tarmac and Asphalt. 
 
 ## What is Tungsten?
-Tungsten handles uploading and packing assets for Roblox projects. It was built out of frustration with the existing tools — Tarmac is abandoned, and Asphalt (while great) doesn't support spritesheet packing.
+Tungsten handles uploading and packing assets for Roblox projects. It was built during the making of [LucideRoblox](https://github.com/notmagniill/LucideRoblox), when I was frustrated with the existing tools. Tarmac is completely unusable, and Asphalt (while great) doesn't support spritesheet packing.
 
 Tungsten combines the best of both:
 - **Spritesheet packing** from Tarmac
@@ -25,3 +25,21 @@ Tungsten aims to become a more modern alternative of Tarmac and Asphalt, while m
 
 > [!TIP]
 > Have an idea? Feel free to submit one with the `enhancements` tag in the Issues tab!
+
+## What should I use then?
+Choosing which asset management tool depends on what your project needs, here's a little comparison between the three:
+| Feature | Tungsten | Asphalt | Tarmac |
+| ------- | -------- | ------- | ------ |
+| **Status** | ✅ Active | ✅ Active | ❌ Broken |
+| **API** | Open Cloud | Open Cloud | Legacy Web API |
+| **Packing** | ✅ Supported | ❌ Not Supported | ⚠️ Supported (read 1) |
+| **Codegen** | ✅ Supported | ✅ Supported (with TypeScript support) | ✅ Supported |
+| **Asset Support** | Images (more coming) | Images, Audios, Videos, Models, Animations | Images only |
+> 1. If your input images are not in the RGBA format Tarmac will **not** accept your files and **panic**.
+
+If you still don't know which to use, choose:
+- **Tungsten**, if your current priority is **image assets** and you need the spritesheet packing feature.
+- **Asphalt**, if you need to upload **multiple asset types**, the ability to use **TypeScript** for codegen, or just a **reliable** asset management tool.
+- Please, **do not use Tarmac**. It **relies** on the Legacy Web API and because of that it is **broken and is currently not even usable** as it breaks on one bug while syncing.
+
+Hope that helped you make up your mind!
