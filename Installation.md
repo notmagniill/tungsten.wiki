@@ -1,5 +1,3 @@
-## Installation
-
 Tungsten requires Rust to be installed. If you don't have it, grab it from
 [rust-lang.org](https://www.rust-lang.org/learn/get-started).
 
