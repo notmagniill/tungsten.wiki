@@ -12,3 +12,15 @@ Tungsten combines the best of both:
 - **Clear, helpful error messages** from neither
 
 Tungsten aims to become a more modern alternative of Tarmac and Asphalt, while maintaining it's ease of use.
+
+## Features
+### Available
+- Syncing images directly to Roblox (packing spritesheets supported)
+- Generates Luau code for you to reference your assets in your projects'
+- Target between Roblox users and groups
+### Planned
+- Support for **more asset types** like audio, animations, models and more.
+- Ability to process SVGs to PNGs similar to Asphalt
+- Defining assets you already uploaded
+- High DPI detection similar to Tarmac
+Feel free to suggest more features in the Issues tabs whenever you want.
