@@ -5,6 +5,9 @@ Tungsten can be installed in various different ways.
 You can install Tungsten with Mise by running:
 ```
 mise install github:notmagniill/tungsten
+```
+You can then run this command when you want to use it for your projects:
+```
 mise use github:notmagniill/tungsten
 ```
 
@@ -13,7 +16,6 @@ You can install Tungsten with Rokit (and [Aftman](https://github.com/LPGhatguy/a
 ```
 rokit add notmagniill/tungsten
 ```
-Remember to change the command to whatever you are installing Tungsten with.
 
 ## Cargo
 Installing with Cargo requires Rust to be installed. If you don't have it, grab it from
