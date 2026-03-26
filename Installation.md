@@ -7,7 +7,7 @@
 ## [Mise (mise-en-place)](https://mise.jdx.dev/)
 Mise is a polyglot tool manager that can handle **Tungsten** directly from GitHub.
 
-To install and activate **Tungsten** in your current directory:
+To install and activate **Tungsten** in your current directory, run:
 ```bash
 mise use github:notmagniill/tungsten
 ```
@@ -42,7 +42,7 @@ After updating your configuration, run:
 foreman install
 ```
 
-## [Cargo](https://www.google.com/search?q=https://crates.io/crates/tungsten-cli)
+## [Cargo](https://crates.io/crates/tungsten-cli)
 Installing via Cargo requires the Rust toolchain. If you don't have it, you can get it at [rust-lang.org](https://www.rust-lang.org/learn/get-started).
 
 To install the **Tungsten** CLI globally:
